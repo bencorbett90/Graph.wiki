@@ -40,3 +40,7 @@ The gradient is the heart of the image tab. It allows you to change the color ma
 ##Animation
 
 As mentioned earlier you can animate the image over some t axis if want. If you do so, then a slider will pop up below the image that specifies your position along the t axis. You can move the slider to move along the t axis. Furthermore you can press spacebar to move along the t axis at a constant rate. You can also do this using the arrow keys. Using the t axis to animate the image will be substantially faster than using the spin box in the Image Data table.
+
+##Copying and Pasting
+
+Pasting an image into an image tab is pretty straight forward, but it's slightly more complicated if you're pasting a trace into an image tab. If the trace's dependent parameter doesn't have at least two independent parameters nothing happens since you can't create an image from 1D data. Otherwise the independent parameter of the trace is put on the x axis of the image and the y axis is chosen arbitrarily.
