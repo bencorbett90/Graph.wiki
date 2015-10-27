@@ -13,3 +13,6 @@ Each trace currently has five attributes displayed in the trace table.
 * A button to delete the trace.
 
 ##Trace Data
+![Trace Data](https://github.com/qnl/guis/blob/master/graph/photos/trace%20data.JPG)
+
+The trace data table allows you to edit the slice that the currently selected trace displays. The three drop down lists at the top allow you to specify the dataset and 
