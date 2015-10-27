@@ -11,3 +11,5 @@ Each trace currently has five attributes displayed in the trace table.
 * An update button which updates the trace if the datastore server updates the trace's data.
 * An appearance button that currently does nothing.
 * A button to delete the trace.
+
+##Trace Data
