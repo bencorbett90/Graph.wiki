@@ -15,3 +15,15 @@ Graph is capable of opening HDF5 files, to do so use the 'File' menu bar. After 
 ![Example 1](https://github.com/qnl/guis/blob/master/graph/photos/Capture.JPG)
 
 When you want to create a new plot you have two options. You can either right click on a dataset or a parameter of a dataset and the program will create a plot for you, or you can click on either the 'Create New Trace' or 'Create New Image' button and fill in the parameters yourself.
+
+##Menu bar and shortcuts
+The are all options that can be accessed in the menu bar, but also have shortcuts.
+* 'Ctr+O' - Open a new file
+* 'Ctr+T' - Open a new Trace Tab
+* 'Ctr+I' - Open a new Image Tab
+* 'Alt+Z' - Zoom to the currently selected plot
+* 'Ctr+X' - Cut the currently selected plot
+* 'Ctr+C' - Copy the currently selected plot
+* 'Ctr+V' - Paste the currently selected plot
+
+You can also hide the sidebar and gutter via the view menu. If you wish to adjust the size instead of hide completely you can grab the boundary and slide it 
