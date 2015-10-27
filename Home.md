@@ -26,4 +26,4 @@ The are all options that can be accessed in the menu bar, but also have shortcut
 * 'Ctr+C' - Copy the currently selected plot
 * 'Ctr+V' - Paste the currently selected plot
 
-You can also hide the sidebar and gutter via the view menu. If you wish to adjust the size instead of hide completely you can grab the boundary and slide it 
+You can also hide the sidebar and gutter via the view menu. If you wish to adjust their size instead of hide either completely you can grab their boundary and slide it 
