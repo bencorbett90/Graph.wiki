@@ -25,3 +25,6 @@ The trace appearance table allows you to edit the appearance of the currently se
 ##Gutter
 ![Trace Gutter](https://github.com/qnl/guis/blob/master/graph/photos/trace%20gutter.JPG)
 
+The gutter allows you to control the appearance of the entire plot. You can adjust the range manually or you can use the auto scale buttons to automatically scale either axis to show all traces. You can change the background color as well as the color of the grid. Furthermore you can switch to log axis though be careful with negative values. You can also toggle the legend on and off, as well as locking the view ratio which is a handy feature that locks the scale of the x and y axis at 1:1.
+
+##Copying and Pasting
