@@ -15,4 +15,4 @@ Each trace currently has five attributes displayed in the trace table.
 ##Trace Data
 ![Trace Data](https://github.com/qnl/guis/blob/master/graph/photos/trace%20data.JPG)
 
-The trace data table allows you to edit the slice that the currently selected trace displays. The three drop down lists at the top allow you to specify the dataset and 
+The trace data table allows you to edit the slice that the currently selected trace displays. The three drop down lists at the top allow you to specify the dataset, the independent variable and the dependent variable that you want to plot. The table below allows you to fine-tune the slice. The first column is the name of each independent variable, the second is the range over which the slice is taken, and the final column is the value of the parameter at the end points of the slice. The first row will always be the independent parameter being plotted and therefore you can select a range of values. All other parameters only allow a single index. The program is very responsive and you can slice through multiple gigabytes of data and the plot will update as you vary the slice.
