@@ -21,3 +21,13 @@ If you so desire you can have Graph draw isocurves or level curves on the curren
 ![with isocurves](https://github.com/qnl/guis/blob/master/graph/photos/with%20isocurves.JPG)
 
 ![isocurve zoom](https://github.com/qnl/guis/blob/master/graph/photos/isocurve%20zoom.JPG)
+
+##Gutter
+![Image Gutter](https://github.com/qnl/guis/blob/master/graph/photos/image%20gutter.JPG)
+
+The image gutter is almost identical to the trace gutter, except that it also includes a spin boxes for the t axis as well as the range of the color gradient. Additionally it has two buttons for x and y slices of the image.
+
+##Image slices
+![Image slice](https://github.com/qnl/guis/blob/master/graph/photos/image%20slicing.JPG)
+
+By clicking on either of the slice buttons on the gutter bar you can immediately view a 1D slice through the displayed image. If you choose x-slice then a horizontal bar will appear over the image that you can drag to change the y coordinate of the slice. A plot will then pop up below the image that will display the 1D slice. The plot will update as the bar is moved or as the image changes. Furthermore the axis of the plot are linked to the axis of the image, so the slice plot will always perfectly match up with the image plot. In addition any plotted isocurves will show up as horizontal bars in the slice plot.  
