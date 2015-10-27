@@ -37,3 +37,6 @@ By clicking on either of the slice buttons on the gutter bar you can immediately
 
 The gradient is the heart of the image tab. It allows you to change the color map that determines how each point gets assigned a color. The left part of the gradient displays a histogram of the number of points at each z-value. The blue region represents the range of the color map, which you can change by dragging the bars or with the spin boxes in the gutter. You can right click on the color bar itself to select from a range of preset color maps, or you can define your own by clicking just left of the bar to add a pointer. Double click on a pointer to select its color and drag it to change its position. The menu button allows you to either export the image or to open an image manipulation menu. The ROI button generates a region of interest that is used with the image manipulation menu.
 
+##Animation
+
+As mentioned earlier you can animate the image over some t axis if want. If you do so, then a slider will pop up below the image that specifies your position along the t axis. You can move the slider to move along the t axis. Furthermore you can press spacebar to move along the t axis at a constant rate. You can also do this using the arrow keys. Using the t axis to animate the image will be substantially faster than using the spin box in the Image Data table.
