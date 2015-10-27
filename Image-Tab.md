@@ -36,3 +36,4 @@ By clicking on either of the slice buttons on the gutter bar you can immediately
 ![Image gradient](https://github.com/qnl/guis/blob/master/graph/photos/image%20gradient.JPG)
 
 The gradient is the heart of the image tab. It allows you to change the color map that determines how each point gets assigned a color. The left part of the gradient displays a histogram of the number of points at each z-value. The blue region represents the range of the color map, which you can change by dragging the bars or with the spin boxes in the gutter. You can right click on the color bar itself to select from a range of preset color maps, or you can define your own by clicking just left of the bar to add a pointer. Double click on a pointer to select its color and drag it to change its position. The menu button allows you to either export the image or to open an image manipulation menu. The ROI button generates a region of interest that is used with the image manipulation menu.
+
