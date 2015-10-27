@@ -1,4 +1,4 @@
-OVERVIEW PHOTO
+![Trace Tab overview](https://github.com/qnl/guis/blob/master/graph/photos/Trace%20Tab%20overview.JPG)
 
 ##Trace Table
 PHOTO OF TRACE TABLE
