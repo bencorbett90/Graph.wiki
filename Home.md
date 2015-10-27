@@ -11,10 +11,10 @@ This should do it unless you want to run Graph as as a remote server in which ca
 Now simply clone the repository and execute the command `python graph/graph.py` to fire up the program.
 
 ##Opening a file
-Graph is capable of opening HDF5 files, to do so use the 'File' menu bar. An OS file browser should pop up and select one or more properly formatted HDF5 files. After doing so a file will appear in the upper left corner. You can click on the file to reveal all of it's datasets, and you can click on each dataset to reveal it's parameters.
+Graph is capable of opening HDF5 files, to do so use the 'File' menu bar. An OS file browser should pop up and select one or more properly formatted HDF5 files. After doing so a file will appear in the upper left corner. You can click on the file to reveal all of it's dependent variables, and you can click on each dependent variable to show it's independent variables and their dimensions.
 ![Example 1](https://github.com/qnl/guis/blob/master/graph/photos/Capture.JPG)
 
-When you want to create a new plot you have two options. You can either right click on a dataset or a parameter of a dataset and the program will create a plot for you, or you can click on either the 'Create New Trace' or 'Create New Image' button and fill in the parameters yourself.
+When you want to create a new plot you have two options. You can either right click on an dependent or independent parameter of a dataset and the program will create a plot for you, or you can click on either the 'Create New Trace' or 'Create New Image' button and fill in the parameters yourself. If you right click on a dependent parameter it will plot that parameter versus its first independent parameter.
 
 ##Menu bar and shortcuts
 The are all options that can be accessed in the menu bar, but also have shortcuts.
