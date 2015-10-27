@@ -1,4 +1,5 @@
 #Welcome to the Graph wiki!
+![front image](https://github.com/qnl/guis/blob/master/graph/photos/front%20image.JPG)
 This wiki will go over how to install and use Graph effectively. Graph presents a tabbed interface to data visualization. There are currently two types of tabs, one that displays 1D slices of a dataset and another that displays 2D slices. They both have a fair amount in common, and this page will explain features present in both. For a more detailed description of the unique features of the tabs see their respective Wiki pages.
 
 ##Installation
