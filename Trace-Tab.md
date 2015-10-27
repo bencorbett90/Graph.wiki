@@ -28,3 +28,4 @@ The trace appearance table allows you to edit the appearance of the currently se
 The gutter allows you to control the appearance of the entire plot. You can adjust the range manually or you can use the auto scale buttons to automatically scale either axis to show all traces. You can change the background color as well as the color of the grid. Furthermore you can switch to log axis though be careful with negative values. You can also toggle the legend on and off, as well as locking the view ratio which is a handy feature that locks the scale of the x and y axis at 1:1.
 
 ##Copying and Pasting
+Pasting a trace into a trace tab does what you would expect it to do, but pasting an image into a trace tab is slightly more complicated. If you paste an image into a trace tab it will plot the dependent variable of the image versus the dependent variable on the x axis of the image.
