@@ -1,1 +1,23 @@
-adfad
+![Image Tab](https://github.com/qnl/guis/blob/master/graph/photos/Image%20tab.JPG)
+
+##Image Table
+![Image Table](https://github.com/qnl/guis/blob/master/graph/photos/image%20table.JPG)
+
+The image table is almost identical to the trace table except that since only one image can be shown at once there is no 'show' button or appearance button.
+
+##Image Data
+![Image Data](https://github.com/qnl/guis/blob/master/graph/photos/image%20data.JPG)
+
+The image data table is where you can edit the slice that the current image displays. It is almost identical to the trace data table. Using the drop down lists at the top you select the dataset and dependent variable that you want to plot. Then you must select at least two independent variables to plot on the x and y axis. If you want you can select a third independent variable to use as the time or t axis. If have a variable assigned to the t axis then you can turn the 2D slice into a 3D slice displayed as a video. There is also the c or color axis, this is hardly ever useful. It is used if you have data that is stored as a RGB values and you want to color the data using these values instead of a gradient.
+
+Once you've selected the dependent variable and the independent variables that you want to plot it against you can fine tune the slice by using the table much like for the trace data table.
+
+##Isocurves
+![Isocurves](https://github.com/qnl/guis/blob/master/graph/photos/isocurves.JPG)
+
+If you so desire you can have Graph draw isocurves or level curves on the current image. These are surfaces of constant height. You adjust the height that each level curve is drawn at as well as it's color and width. Furthermore if you want to can use the gradient to set the color for all isocurves based on their relative heights. Isocurves can be very informative, but they are also very computationally expensive. If you want to be able to vary the currently displayed data in a responsive manner it is recommended to turn off isocurves, this includes when you animate the image along the t axis. Luckily it is very easy to turn isocurves on and off by simply clicking the button in the top left. Below is an image before isocurves, the same image with a blue curve at z=5, a black curve at z=10, and a yellow curve at z=15.
+![without isocurves](https://github.com/qnl/guis/blob/master/graph/photos/before%20isocurves.JPG)
+
+![with isocurves](https://github.com/qnl/guis/blob/master/graph/photos/with%20isocurves.JPG)
+
+![isocurve zoom](https://github.com/qnl/guis/blob/master/graph/photos/isocurve%20zoom.JPG)
